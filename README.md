@@ -16,7 +16,11 @@ Un jeu d'aventure en 2D, vu de dessus, où tu es un petit cube.</p>
 
 ---
 
-## 🆕 Quoi de neuf ? (v0.2.9)
+## 🆕 Quoi de neuf ? (v1.3.0)
+
+- ⚙️ **Un moteur tout neuf** : le jeu est maintenant fabriqué avec Godot 4.8, la dernière version du moteur. Tes parties sont gardées, et rien ne change dans ta façon de jouer.
+
+## v0.2.9
 
 - ⚔️ **Armes et armures avec un contour de dessin animé** : ton cube, son arme et son armure sont maintenant bien dessinés, comme les monstres et les animaux (sur ordinateur).
 - 🎒 **Les icônes des objets aussi** : dans l'inventaire et les boutiques.
